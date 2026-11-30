@@ -71,3 +71,8 @@ variable "node_pool_subnet_name" {
   description = "Subnet for the default node pool. Empty uses the cluster subnet."
 }
 
+variable "workload_identity_enabled" {
+  type        = bool
+  default     = false
+  description = "Turn on AKS workload identity, so a pod can log in to Azure as a user-assigned managed identity that trusts it through a federated credential."
+}
