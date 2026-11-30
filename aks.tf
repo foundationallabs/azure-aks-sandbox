@@ -73,7 +73,7 @@ module "aks" {
     }
   }
 
-  workload_identity_enabled = false
+  workload_identity_enabled = var.workload_identity_enabled
 
   depends_on = [azapi_update_resource.clear_subnet_delegations]
 }
